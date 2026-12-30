@@ -1,0 +1,9 @@
+change_id,title,service,change_type,impact,users_affected,planned_start,status,rollback_plan,testing_done,approver,backup_verified
+CHG-1001,Patch print server,Printing,standard,low,20,2027-01-05,scheduled,yes,yes,it-lead,yes
+CHG-1002,Upgrade ERP database,ERP,normal,high,1200,2027-01-03,approved,no,yes,change-board,no
+CHG-1003,Fix VPN gateway outage,VPN,emergency,medium,300,2026-12-31,scheduled,yes,no,,yes
+CHG-1004,Update CRM workflow,CRM,normal,medium,80,2027-01-08,scheduled,yes,yes,change-board,yes
+CHG-1005,Replace file share permissions,File shares,normal,low,10,2026-12-20,scheduled,yes,no,it-lead,yes
+CHG-1006,Move mailboxes to new server,Email,normal,high,400,2027-01-10,scheduled,yes,yes,,yes
+CHG-1004,Update CRM workflow copy,CRM,normal,medium,80,2027-01-09,draft,yes,yes,change-board,yes
+CHG-1007,Old firewall rule cleanup,Network,normal,high,900,2026-12-15,implemented,yes,yes,change-board,yes
